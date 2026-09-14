@@ -1,0 +1,186 @@
+# One focused illustration or code example per slide.
+# Supporting examples and source caveats live in speaker-notes.toml.
+
+[slides."01-timeline"]
+section = "第一章 · 限制解放"
+title = "从能够并发，到怎样并发得好"
+takeaway = "能力释放以后，保护责任由谁接手？"
+status = "选取三个发布节点 · 2025：多解释器标准库入口，自由线程正式但仍可选"
+alt = "三个历史节点：2001 yield，2015 async/await，2025 多解释器入口与可选自由线程。"
+details = ["01-timeline"]
+
+[slides."02-01-pause"]
+section = "第二章 · 暂停"
+title = "暂停以后，现场还在"
+takeaway = "yield 交还控制权；恢复时，从暂停处继续。"
+status = "next / send 推进生成器 · close 触发协作清理"
+example = "02-01-pause"
+details = ["02-01-pause"]
+
+[slides."02-02-wait"]
+section = "第二章 · 任务怎样被组织"
+title = "等结果时，推进别的任务"
+takeaway = "await 标出可能的暂停；Task 由事件循环推进。"
+status = "await 只是可能暂停 · 协作交错不等于 CPU 并行"
+alt = "同一执行时间线上，A 暂停等待，B 运行，随后 A 继续；只有一条执行轨道。"
+details = ["02-02-wait", "02-timeline"]
+
+[slides."02-03-ownership"]
+section = "第二章 · 任务归属"
+title = "函数返回了，任务归谁？"
+takeaway = "创建任务只是分叉；等待、异常和清理还需要负责人。"
+status = "Task 可以超出创建它的函数生命周期"
+alt = "请求函数在返回时结束，创建的子任务继续跨过返回时刻，留下谁来收尾的问题。"
+details = ["02-03-ownership"]
+
+[slides."02-04-taskgroup"]
+section = "第二章 · 任务怎样被组织"
+title = "任务分出去，责任收回来"
+takeaway = "TaskGroup 用作用域接住等待、异常和清理。"
+status = "Python 3.11+ · 仅管理经本组创建的任务 · 取消是协作式请求"
+alt = "TaskGroup 作用域内，一路失败触发另一路取消请求；组内任务收尾后才退出作用域。"
+details = ["02-04-taskgroup", "02-05-structure"]
+
+[slides."03-04-parallel"]
+section = "第三章 · 任务怎样真并行"
+title = "三条路线，选择不同边界"
+takeaway = "进程隔开地址空间，解释器隔开状态，自由线程共享运行时。"
+status = "蓝圆：任务 · 橙方：状态 · 三路共存；自由线程需可选构建且 GIL 关闭"
+alt = "三栏对照：两个进程；一个进程内的两个解释器；一个解释器内共享状态的两个自由线程。"
+details = ["03-04-parallel", "03-timeline"]
+
+[slides."03-01-processes"]
+section = "第三章 · 多进程"
+title = "跨过进程边界，工作仍能组合"
+takeaway = "各有地址空间；参数和结果通过进程池交接。"
+status = "Python 3.14 · 示例另存为 .py 运行 · 可序列化的函数、参数与结果"
+example = "03-01-processes"
+details = ["03-01-processes"]
+
+[slides."03-02-interpreters"]
+section = "第三章 · 多解释器"
+title = "状态分开，数据明确交接"
+takeaway = "各自持有 GIL；跨解释器传值，要说清复制还是共享。"
+status = "Python 3.14 解释器池走 pickle · 同一进程，仍有进程级共享资源"
+alt = "同一进程内，解释器 A、B 各自保存状态和 GIL，通过消息箭头明确交接数据。"
+details = ["03-02-interpreters", "03-02a-interpreter-state", "03-02b-interpreter-transfer"]
+
+[slides."03-03-threads"]
+section = "第三章 · 自由线程"
+title = "共享运行时，也能多核执行"
+takeaway = "GIL 关闭以后，局部保护与应用同步接手。"
+status = "Python 3.14：正式支持、仍可选 · 需要 free-threaded 构建且 GIL 关闭"
+alt = "同一解释器内，GIL 关闭，两条线程执行轨道连接共享状态；共享不表示任意写入安全。"
+details = ["03-03-threads"]
+
+[slides."04-01-boundaries"]
+section = "第四章 · 任务怎样共享状态"
+title = "先减少共同写入"
+takeaway = "留在本地，通过消息交接，或者让大家只读。"
+status = "队列不自动转移所有权 · frozendict：Python 3.15 RC，仅浅层不可变"
+alt = "三种可组合的选择：本地状态彼此分开，消息明确传递，只读状态供多个任务读取。"
+details = ["04-01-boundaries", "04-timeline"]
+
+[slides."04-01a-local"]
+section = "第四章 · 本地状态"
+title = "请求切换，状态跟着任务走"
+takeaway = "ContextVar 隔离上下文中的绑定。"
+status = "Task 默认复制当前 Context · 不深拷贝其中的可变值"
+alt = "两个 Task 各自绑定不同的请求标识；边界表示上下文绑定分开，不表示对象深拷贝。"
+details = ["04-01a-local"]
+
+[slides."04-01b-transfer"]
+section = "第四章 · 数据传递"
+title = "消息照样传，大块数据少搬运"
+takeaway = "pickle 传元数据，带外通道单独交付缓冲。"
+status = "PEP 574 · Python 3.8+ · 需显式启用；不保证自动零拷贝"
+alt = "元数据经过 pickle 消息路径，大块缓冲经独立带外路径交付；两条路径汇集到接收端。"
+details = ["04-01b-transfer"]
+
+[slides."04-01c-immutable"]
+section = "第四章 · 不可变"
+title = "关系冻住了，值未必冻住"
+takeaway = "frozendict 固定键值关系，内部 list 仍可修改。"
+status = "PEP 814 · Python 3.15 RC · 浅层不可变"
+alt = "frozendict 的固定映射关系指向一个仍可修改的 list；不可变边界不递归包住列表内容。"
+details = ["04-01c-immutable"]
+
+[slides."04-02-race"]
+section = "第四章 · 共同修改"
+title = "各步安全，整段仍要保护"
+takeaway = "检查、计算、写入，要放进同一个同步边界。"
+status = "有 GIL 也可能竞态 · 所有访问遵守同一把锁"
+alt = "上方两项工作交错，重复检查并写入；下方同一把锁覆盖检查、计算与写入完整操作。"
+details = ["04-02-race", "04-08-lock"]
+
+[slides."04-04-refcounts"]
+section = "第四章 · 引用计数"
+title = "少争计数器，仍要协调存活"
+takeaway = "常走本地路径，跨线程时协调共享计数。"
+status = "CPython 3.14 free-threaded · 偏置所属线程是记账优化，不是业务独占"
+alt = "同一对象的本地计数和共享计数，通过不同路径参与协调；没有相加即释放的箭头。"
+details = ["04-03-protection", "04-04-refcounts", "04-04a-biased-counting"]
+
+[slides."04-04b-deferred-counting"]
+section = "第四章 · 少记与分散记"
+title = "少争计数器，还要补齐存活信息"
+takeaway = "栈引用要补看，分散的计数要汇总。"
+status = "CPython 3.14 free-threaded · 两种机制可组合，只适用特定对象"
+alt = "两条独立路径：栈引用由 GC 补看，分线程计数经协调汇总；不是连续流水线。"
+details = ["04-04b-deferred-counting"]
+
+[slides."04-05a-gc-heap"]
+section = "第四章 · 找到对象与引用"
+title = "分配器找到对象，类型说明引用"
+takeaway = "mimalloc 提供对象位置，tp_traverse 提供引用关系。"
+status = "CPython 3.14 free-threaded · 扩展仍须履行 GC 遍历责任"
+alt = "左侧 mimalloc 找到候选对象，右侧 tp_traverse 描述这些对象间的引用；图示不表示对象搬迁。"
+details = ["04-05a-gc-heap"]
+
+[slides."04-05-memory-gc"]
+section = "第四章 · 内存与 GC"
+title = "先找不可达，再确认没有复活"
+takeaway = "终结器可能改变引用关系，因此前后各检查一次。"
+status = "CPython 3.14 free-threaded 正常路径 · 终结器与断环在恢复后执行"
+alt = "查不可达与查复活各有一个暂停窗口；两个窗口之间恢复运行终结器，第二次恢复后断环。"
+details = ["04-05-memory-gc", "04-05b-gc-cycle"]
+
+[slides."04-06-containers"]
+section = "第四章 · 容器保护"
+title = "内部安全，不包办应用正确"
+takeaway = "对象锁与安全读取保护内部；应用仍要保护完整操作。"
+status = "部分读取先乐观尝试，必要时退回加锁路径"
+alt = "运行时与扩展协作保护容器内部，应用另行保护完整状态操作；两种责任并列。"
+details = ["04-06-containers"]
+
+[slides."04-07-extensions"]
+section = "第四章 · 扩展适配"
+title = "扩展也要适配并发"
+takeaway = "声明支持，还要审查共享状态与对象存活。"
+status = "CPython 3.14 C API 片段 · 支持声明本身不会修好竞态"
+example = "04-07-extensions"
+details = ["04-07-extensions"]
+
+[slides."05-summary"]
+section = "第五章 · 自由之后"
+title = "局部结构，接手保护责任"
+takeaway = "任务有归属，执行有位置，状态有边界。"
+status = "三个问题的共同答案 · 讲者的设计归纳"
+alt = "三个并列责任：任务归属用责任树表示，执行位置用执行轨道表示，状态边界用有界状态表示。"
+details = ["04-09-state", "05-timeline-summary"]
+
+[slides."05-outlook"]
+section = "第五章 · 开放探索"
+title = "让关系进入运行时？"
+takeaway = "由我们声明任务的要求，让运行时安排必要顺序。"
+status = "PEP 789 / 805：Draft · BOC / bocpy：第三方实验 · 尚非既定路线"
+image = false
+details = ["05-timeline-outlook"]
+
+[slides."05-02-bocpy"]
+section = "第五章 · Behavior-Oriented Concurrency"
+title = "自由，不是没有顺序"
+takeaway = "手动连接锁与等待，或向 BOC 声明所需资源。"
+status = "同一路径先提交 A/B，再提交 C · 仅协调声明的 Cown · 无事务回滚"
+alt = "A 需要 x，B 需要 y，两者无顺序边；C 需要 x、y，等待 A、B 完成。手动方式连接锁与等待，BOC 声明资源。"
+details = ["05-01-manual-state", "05-02-bocpy"]

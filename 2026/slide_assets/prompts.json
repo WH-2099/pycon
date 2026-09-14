@@ -1,0 +1,249 @@
+[
+  {
+    "id": "01-timeline",
+    "asset": "public/illustrations/01-timeline.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-11",
+    "source": "/root/.codex/generated_images/01a092c9-7d74-7503-b0af-da92ad963c7c/exec-fb9c8449-2f72-4d81-bf11-9f768dd2aa57.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "52f2963d0eed49eb51ab967beb97e0b332a3947d7daa81b6903eae2560776dd8",
+    "prompt": "Use case: infographic-diagram. Asset type: compact technical talk slide illustration. Landscape 3:2, 1536x1024. Pure white background. Crisp flat vector-like editorial diagram (raster output), navy #172033 text and outlines, blue #087fbd, amber #d97706, teal #16836b accents; red only for failure. No gradients, shadows, texture, decorative pictures, title, footer, legend, or explanatory paragraphs. Large bold sans-serif labels, minimum strokes, generous whitespace, everything inside 5% margins.\nFINAL EDIT TARGET: Preserve every existing position and exact word, no layout changes. Unify all three milestone dots to identical radius and uniform solid #087fbd blue. All text and thin timeline navy #172033. Pure white background and crisp flat edges. Exact years 2001 / 2015 / 2025; exact labels yield / async/await / 多解释器入口 / 自由线程可选. Keep generous outer margins, balanced 3 groups and current large typography. No added marks."
+  },
+  {
+    "id": "02-02-wait",
+    "asset": "public/illustrations/02-02-wait.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-11",
+    "source": "/root/.codex/generated_images/01a092c9-7d74-7503-b0af-da92ad963c7c/exec-47706c21-5a03-464f-bf86-0d8441f158ac.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "20cec198e167fc582cc397f3cecdbdecb6c98257832582ebf2320a8b3dd8e63d",
+    "prompt": "Use case: infographic-diagram. Asset type: compact technical talk slide illustration. Landscape 3:2, 1536x1024. Pure white background. Crisp flat vector-like editorial diagram (raster output), navy #172033 text and outlines, blue #087fbd, amber #d97706, teal #16836b accents; red only for failure. No gradients, shadows, texture, decorative pictures, title, footer, legend, or explanatory paragraphs. Large bold sans-serif labels, minimum strokes, generous whitespace, everything inside 5% margins.\nFINAL EDIT TARGET: Keep exact layout and six labels A, B, A, await, 继续, A 等待. Final consistency pass only: upper arrows directly above A/B and B/A boundaries with matching shafts/heads, bracket endpoint centers exactly at same x coordinates. Uniform blue087fbd A blocks, amberd97706 B block, navy172033 border/text, teal16836b upper arrows. Pure white background, no gradients, no further labels. Entire one-lane A/B/A execution strip and arrow inside current generous margins."
+  },
+  {
+    "id": "02-03-ownership",
+    "asset": "public/illustrations/02-03-ownership.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-12",
+    "source": "/root/.codex/generated_images/01a092c9-7d74-7503-b0af-da92ad963c7c/exec-1bfa46b5-5928-4708-a758-f3147070d38f.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "cf1cf1145cd64136d3908d86672659df4b6c5ce948fce2db8c38052e6486db84",
+    "prompt": "Use case: infographic-diagram. Asset type: compact technical talk slide illustration. Landscape 3:2, 1536x1024. Pure white background. Crisp flat vector-like editorial diagram (raster output), navy #172033 text and outlines, blue #087fbd, amber #d97706, teal #16836b accents; red only for failure. No gradients, shadows, texture, decorative pictures, title, footer, legend, or explanatory paragraphs. Large bold sans-serif labels, minimum strokes, generous whitespace, everything inside 5% margins.\nFINAL EDIT TARGET: Preserve exact four labels, position, font sizes, line width and entire function/child-lifetime diagram. Only flatten all color accents to solid navy #172033, blue #087fbd, teal #16836b, amber #d97706. No highlight/shadow/texture. Upper function returns at cap, lower child continues visibly beyond and ends in question 谁收尾？; keep this unchanged. No added content."
+  },
+  {
+    "id": "02-04-taskgroup",
+    "asset": "public/illustrations/02-04-taskgroup.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-11",
+    "source": "/root/.codex/generated_images/01a092c9-7d74-7503-b0af-da92ad963c7c/exec-72960fbd-e481-4116-acb4-450387ca7541.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "cd6e5e08cba0f9bb4c39e09242fd6749dded6d81daf6649d2386941eea2c1e6b",
+    "prompt": "Use case: infographic-diagram. Asset type: compact technical talk slide illustration. Landscape 3:2, 1536x1024. Pure white background. Crisp flat vector-like editorial diagram (raster output), navy #172033 text and outlines, blue #087fbd, amber #d97706, teal #16836b accents; red only for failure. No gradients, shadows, texture, decorative pictures, title, footer, legend, or explanatory paragraphs. Large bold sans-serif labels, minimum strokes, generous whitespace, everything inside 5% margins.\nFINAL EDIT TARGET: Move only TaskGroup heading left by about 50px to center x=664 of the dashed scope. Preserve exact branch topology, six labels, cancellation request then cleanup, both child ends join at 全部结束 inside scope before 退出 outside. Keep scope margin and exit margin. Final palette consistency: navy172033 lines/text, blue087fbd start/exit, teal16836b cleanup, amberd97706 cancellation arrow, red dc2626 failure; perfectly flat fills without highlights. Do not alter join bar or other label placements."
+  },
+  {
+    "id": "03-04-parallel",
+    "asset": "public/illustrations/03-04-parallel.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-11",
+    "source": "/root/.codex/generated_images/01a092c9-7d74-7503-b0af-da92ad963c7c/exec-6ed9475a-25fb-4e2a-9b22-0a43f94c2e9e.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "1a6ef5ab7046e0588c0051b9a87c80447f213ed6d081dcbda0408ca0a0b17cd7",
+    "prompt": "Use case: infographic-diagram. Asset type: compact technical talk slide illustration. Landscape 3:2, 1536x1024. Pure white background. Crisp flat vector-like editorial diagram (raster output), navy #172033 text and outlines, blue #087fbd, amber #d97706, teal #16836b accents; red only for failure. No gradients, shadows, texture, decorative pictures, title, footer, legend, or explanatory paragraphs. Large bold sans-serif labels, minimum strokes, generous whitespace, everything inside 5% margins.\nFINAL EDIT TARGET: Keep internal labels large >=48px and all correct three-column state-isolation topology. Reduce ONLY three top headings to 60px, not internal text. Narrow/reposition column footprints: left independent process pair total x100..500; center process box x560..980 with two interpreter boxes; right process box x1040..1436 with one shared interpreter. This preserves >=100px outside margins at1536 width. Avoid whole-picture scaling because text must remain readable. Keep process/interpreter boundaries, task circles/state squares and arrows unchanged in meaning. Same navy/blue/amber palette, white background. Exactly existing labels, no extra icons or legend. No CPU or performance claims."
+  },
+  {
+    "id": "03-02-interpreters",
+    "asset": "public/illustrations/03-02-interpreters.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-11",
+    "source": "/root/.codex/generated_images/01a092c9-7d74-7503-b0af-da92ad963c7c/exec-622da9e0-845e-4907-b92b-f423508d517c.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "b15208db28a2896a4c0d22df0e91256c9ce6c49059cc43ada3b8d1ac38bd9149",
+    "prompt": "Use case: infographic-diagram. Asset type: compact technical talk slide illustration. Landscape 3:2, 1536x1024. Pure white background. Crisp flat vector-like editorial diagram (raster output), navy #172033 text and outlines, blue #087fbd, amber #d97706, teal #16836b accents; red only for failure. No gradients, shadows, texture, decorative pictures, title, footer, legend, or explanatory paragraphs. Large bold sans-serif labels, minimum strokes, generous whitespace, everything inside 5% margins.\nFINAL EDIT TARGET: Preserve all positions, exact six labels, own GIL and independent state square in each of two interpreters inside one process. Consistency pass only: GIL lock outlines uniform solid teal #16836b, both state squares identical size and uniform amber #d97706, GIL text navy #172033. All blue outlines #087fbd, all fills pure white except amber states. Remove slight highlights/shadows; no added text or symbols. Keep large labels and clear envelope message handoff between boundaries. Never introduce shared ordinary state."
+  },
+  {
+    "id": "03-03-threads",
+    "asset": "public/illustrations/03-03-threads.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-11",
+    "source": "/root/.codex/generated_images/01a092c9-7d74-7503-b0af-da92ad963c7c/exec-517d4278-7ad6-48e5-a1e0-9f5ba4df40ee.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "53a444cfc7e03f82532f056c707a0c9b15ab7c2b1f6091ed7030f9ce6ca3d0d7",
+    "prompt": "Use case: infographic-diagram. Asset type: compact technical talk slide illustration. Landscape 3:2, 1536x1024. Pure white background. Crisp flat vector-like editorial diagram (raster output), navy #172033 text and outlines, blue #087fbd, amber #d97706, teal #16836b accents; red only for failure. No gradients, shadows, texture, decorative pictures, title, footer, legend, or explanatory paragraphs. Large bold sans-serif labels, minimum strokes, generous whitespace, everything inside 5% margins.\nFINAL EDIT TARGET: Preserve exact four labels 同一解释器 · GIL 关闭, 线程 A, 线程 B, 共享状态 and all geometry. Make the two thread rectangles have precisely matching corner radii, same width/height, equal border thickness and symmetric blue arrows into shared state. Keep text sizes, navy172033, blue087fbd, amberd97706, uniform white background/interiors, same margin. Do not add any detail; no locks or safety claims."
+  },
+  {
+    "id": "04-01-boundaries",
+    "asset": "public/illustrations/04-01-boundaries.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-11",
+    "source": "/root/.codex/generated_images/01a092ca-1e0a-7fd2-8ef1-26f8e15e29c9/exec-3d9f8714-7725-4f28-bd50-090d7867b659.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "a73e1f7ab408399b2acb5ea948c39e93481f329e147952d931ec3bd437aea69f",
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target. This is round 5 final polishing after technical reviewer acceptance. Change ONLY the narrow specifics below; all current topology, label spelling, canvas dimensions, margins and correct relationships MUST remain unchanged:\nPreserve ALL connector endpoints exactly. Only unify task-circle sizes and flat palette. Do NOT extend or redraw arrow topology. In particular amber line remains only between two middle task circles through envelope, no amber outside middle strategy.\nFinal style: pure WHITE #ffffff background; flat navy #172033 typography, blue #087fbd, amber #d97706, teal #16836b. Crisp technical-conference diagram, large readable text. No gradients, shadows, texture, bevel, decoration, captions beyond existing requested labels. Landscape 1536x1024. Preserve the accepted diagram rigorously."
+  },
+  {
+    "id": "04-01a-local",
+    "asset": "public/illustrations/04-01a-local.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-12",
+    "source": "/root/.codex/generated_images/01a092c9-7d74-7503-b0af-da92ad963c7c/exec-6d6fcaa4-a668-463d-ae52-a536256ffc6e.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "7b7dd7d8828438564278ba5e7a4f404cb2ad50c98fcd071ed0b1b5350cc46e10",
+    "prompt": "Use case: infographic-diagram. Asset type: compact technical talk slide illustration. Landscape 3:2, 1536x1024. Pure white background. Crisp flat vector-like editorial diagram (raster output), navy #172033 text and outlines, blue #087fbd, amber #d97706, teal #16836b accents; red only for failure. No gradients, shadows, texture, decorative pictures, title, footer, legend, or explanatory paragraphs. Large bold sans-serif labels, minimum strokes, generous whitespace, everything inside 5% margins.\nFINAL EDIT TARGET: Keep current exact six labels, all text positions/sizes and two separate ContextVar binding task boxes. Final consistency only: both outer task boxes identical small corner radius and border thickness, both inner request cards matching radius/width. Flat white background/interiors with no highlight noise. Preserve navy172033, blue087fbd, amberd97706. Keep ContextVar plain unboxed text, no connectors, no deep-copy or mutable-object claim."
+  },
+  {
+    "id": "04-01b-transfer",
+    "asset": "public/illustrations/04-01b-transfer.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-12",
+    "source": "/root/.codex/generated_images/01a092c9-7d74-7503-b0af-da92ad963c7c/exec-6d5b6244-47a8-4beb-9b41-86daa7f9516a.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "8a5347669d955901350a05a423318bbae3318102b9023c5c7d09c895f5c427ac",
+    "prompt": "Use case: infographic-diagram. Asset type: compact technical talk slide illustration. Landscape 3:2, 1536x1024. Pure white background. Crisp flat vector-like editorial diagram (raster output), navy #172033 text and outlines, blue #087fbd, amber #d97706, teal #16836b accents; red only for failure. No gradients, shadows, texture, decorative pictures, title, footer, legend, or explanatory paragraphs. Large bold sans-serif labels, minimum strokes, generous whitespace, everything inside 5% margins.\nFINAL EDIT TARGET: Change ONLY the outer outlines of the tall 发送端 and 接收端 rectangles from blue to navy #172033. Keep upper pickle 元数据 card/route BLUE #087fbd; lower 带外缓冲区 card/route AMBER #d97706. Preserve all positions, four exact labels, font sizes, line thickness and four arrowheads unchanged. Two channels remain distinct same sender/receiver. Pure white. No other modifications."
+  },
+  {
+    "id": "04-01c-immutable",
+    "asset": "public/illustrations/04-01c-immutable.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-12",
+    "source": "/root/.codex/generated_images/01a092ca-1e0a-7fd2-8ef1-26f8e15e29c9/exec-06d2a4a2-3c58-41b9-a5cd-ddb5d4ec627f.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "be74ee3c921d307bc33127bbd920a7a18794e49729cf43817de6f38ad807e414",
+    "prompt": "Use case: precise-object-edit. Image 1 is edit target. ROUND 5 FINAL tiny polish after accepted technical review. Change ONLY:\nRestore k box's small rounded corners of approximately 12px radius. Normalize amber to #d97706. Keep ALL other element positions, labels, immutable boundary, external list and fixed reference arrow unchanged.\nAll current correct topology, exact labels, composition and readable sizes are invariant. Flat sparse technical-conference diagram on completely pure white #ffffff. Navy #172033, subdued blue #087fbd, amber #d97706, teal #16836b; no gradients, bevels, texture, shadows or new details. Landscape1536x1024."
+  },
+  {
+    "id": "04-02-race",
+    "asset": "public/illustrations/04-02-race.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-11",
+    "source": "/root/.codex/generated_images/01a092ca-1e0a-7fd2-8ef1-26f8e15e29c9/exec-445bd081-23bc-4766-b696-d7ffeaeb6b46.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "c170db7f3df08f3be1415240cb778a0532d418030ca1ad43e33faf576af1ade5",
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target. This is round 5 final polishing after technical reviewer acceptance. Change ONLY the narrow specifics below; all current topology, label spelling, canvas dimensions, margins and correct relationships MUST remain unchanged:\nConsistency pass on matching navy typography and uniform line weights ONLY. Keep every scope boundary, single lock, both upper rows, 同一把锁 and 按需 words. NO geometry or semantic change.\nFinal style: pure WHITE #ffffff background; flat navy #172033 typography, blue #087fbd, amber #d97706, teal #16836b. Crisp technical-conference diagram, large readable text. No gradients, shadows, texture, bevel, decoration, captions beyond existing requested labels. Landscape 1536x1024. Preserve the accepted diagram rigorously."
+  },
+  {
+    "id": "04-04-refcounts",
+    "asset": "public/illustrations/04-04-refcounts.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-11",
+    "source": "/root/.codex/generated_images/01a092ca-1e0a-7fd2-8ef1-26f8e15e29c9/exec-bb797e28-efa1-4885-98f5-4cfe981cd828.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "cbae3413588d6e6bab79725f78d11a7736e6d9bd7a2142e17e467a914a69296b",
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target. This is round 5 final polishing after technical reviewer acceptance. Change ONLY the narrow specifics below; all current topology, label spelling, canvas dimensions, margins and correct relationships MUST remain unchanged:\nFinal crisp typography and solid palette pass ONLY. No content or geometry change. Keep four exact labels 同一对象, 本地计数, 共享计数, 协调 and both arrows.\nFinal style: pure WHITE #ffffff background; flat navy #172033 typography, blue #087fbd, amber #d97706, teal #16836b. Crisp technical-conference diagram, large readable text. No gradients, shadows, texture, bevel, decoration, captions beyond existing requested labels. Landscape 1536x1024. Preserve the accepted diagram rigorously."
+  },
+  {
+    "id": "04-04b-deferred-counting",
+    "asset": "public/illustrations/04-04b-deferred-counting.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-12",
+    "source": "/root/.codex/generated_images/01a092ca-1e0a-7fd2-8ef1-26f8e15e29c9/exec-05ef0c17-52dd-4cef-9cd3-a96952a8273f.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "2b15d7d3c6d1e0176b187ee14d68f3627306b7ca52fecc32f302b8a88d981822",
+    "prompt": "Use case: precise-object-edit. Image 1 is edit target. ROUND 5 FINAL tiny polish after accepted technical review. Change ONLY:\nONLY unify upper and lower right-box corner radii to approximately 16px. Preserve established palette, all geometry, arrow endpoints and four labels. No highlights or glow.\nAll current correct topology, exact labels, composition and readable sizes are invariant. Flat sparse technical-conference diagram on completely pure white #ffffff. Navy #172033, subdued blue #087fbd, amber #d97706, teal #16836b; no gradients, bevels, texture, shadows or new details. Landscape1536x1024."
+  },
+  {
+    "id": "04-05a-gc-heap",
+    "asset": "public/illustrations/04-05a-gc-heap.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-12",
+    "source": "/root/.codex/generated_images/01a092ca-1e0a-7fd2-8ef1-26f8e15e29c9/exec-cfac4385-316a-48d3-8fc8-2df01520e5f3.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "f8ffc4833536a2291cded9531c758fd068667afeb1742da5ea920a81360ae687",
+    "prompt": "Use case: precise-object-edit. Image 1 is edit target. ROUND 5 FINAL tiny polish after accepted technical review. Change ONLY:\nONLY clean white-background and color-surface noise; ensure each letter A/B/C/D uses same font size in both panels. Do not add, remove or change ANY reference edge. Keep exactly A→B→C→A on right with isolated D, and no edges left or between panels.\nAll current correct topology, exact labels, composition and readable sizes are invariant. Flat sparse technical-conference diagram on completely pure white #ffffff. Navy #172033, subdued blue #087fbd, amber #d97706, teal #16836b; no gradients, bevels, texture, shadows or new details. Landscape1536x1024."
+  },
+  {
+    "id": "04-05-memory-gc",
+    "asset": "public/illustrations/04-05-memory-gc.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-11",
+    "source": "/root/.codex/generated_images/01a092ca-1e0a-7fd2-8ef1-26f8e15e29c9/exec-ddb34f06-3baf-4154-955f-700b5b81e564.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "0be69ec5087906055e1bea35ed3bce7b391ef55739a69af62437f2d744fa6088",
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target. This is round 5 final polishing after technical reviewer acceptance. Change ONLY the narrow specifics below; all current topology, label spelling, canvas dimensions, margins and correct relationships MUST remain unchanged:\nRemove the last outgoing arrow AFTER 断环 entirely: there is no fifth stage. Preserve exactly the three connecting arrows 1→2→3→4. Enlarge both STW labels to 48px. Keep all four Chinese phase labels and pause windows exactly unchanged.\nFinal style: pure WHITE #ffffff background; flat navy #172033 typography, blue #087fbd, amber #d97706, teal #16836b. Crisp technical-conference diagram, large readable text. No gradients, shadows, texture, bevel, decoration, captions beyond existing requested labels. Landscape 1536x1024. Preserve the accepted diagram rigorously."
+  },
+  {
+    "id": "04-06-containers",
+    "asset": "public/illustrations/04-06-containers.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-11",
+    "source": "/root/.codex/generated_images/01a092ca-1e0a-7fd2-8ef1-26f8e15e29c9/exec-93ff4914-6028-4fa0-9498-7f5d2991d28b.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "f0f24906eabdf8413054f11e1c9fdf973e6e543e98c7444478969c459a273c6e",
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target. This is round 5 final polishing after technical reviewer acceptance. Change ONLY the narrow specifics below; all current topology, label spelling, canvas dimensions, margins and correct relationships MUST remain unchanged:\nFinal match frame stroke weights and replace internal fills with even pale flat colors. Preserve exact five labels 运行时, 容器内部, 扩展适配, 应用, 完整操作. No new icon, border, arrow or detail.\nFinal style: pure WHITE #ffffff background; flat navy #172033 typography, blue #087fbd, amber #d97706, teal #16836b. Crisp technical-conference diagram, large readable text. No gradients, shadows, texture, bevel, decoration, captions beyond existing requested labels. Landscape 1536x1024. Preserve the accepted diagram rigorously."
+  },
+  {
+    "id": "05-summary",
+    "asset": "public/illustrations/05-summary.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-11",
+    "source": "/root/.codex/generated_images/01a092ca-1e0a-7fd2-8ef1-26f8e15e29c9/exec-cc29d330-794a-4568-a799-a7b8be2530bc.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "46ddb1132713436a4622b39f1034b8c2c644ef70a66a378033137b6c9f4dded2",
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target. This is round 5 final polishing after technical reviewer acceptance. Change ONLY the narrow specifics below; all current topology, label spelling, canvas dimensions, margins and correct relationships MUST remain unchanged:\nFinal normalize task-circle outline weights and even pale fills. Preserve exact current column geometry and three navy labels. No inter-column connector or new element.\nFinal style: pure WHITE #ffffff background; flat navy #172033 typography, blue #087fbd, amber #d97706, teal #16836b. Crisp technical-conference diagram, large readable text. No gradients, shadows, texture, bevel, decoration, captions beyond existing requested labels. Landscape 1536x1024. Preserve the accepted diagram rigorously."
+  },
+  {
+    "id": "05-02-bocpy",
+    "asset": "public/illustrations/05-02-bocpy.png",
+    "tool": "built-in image_gen.imagegen",
+    "generated_on": "2026-09-11",
+    "source": "/root/.codex/generated_images/01a092ca-1e0a-7fd2-8ef1-26f8e15e29c9/exec-95e0d8bb-151b-498e-bdab-d5e8374283eb.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "43731a814d34321a29c23a94146155d18317422eef520a3f8d5751f081426388",
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target. This is round 5 final polishing after technical reviewer acceptance. Change ONLY the narrow specifics below; all current topology, label spelling, canvas dimensions, margins and correct relationships MUST remain unchanged:\nMake the TWO bottom captions at least 48px while preserving whitespace and outer margins. Use perfectly flat blue/teal fills, same three-node triangle, exact A{x}, B{y}, C{x,y}, same two arrows. No new relationship or label.\nFinal style: pure WHITE #ffffff background; flat navy #172033 typography, blue #087fbd, amber #d97706, teal #16836b. Crisp technical-conference diagram, large readable text. No gradients, shadows, texture, bevel, decoration, captions beyond existing requested labels. Landscape 1536x1024. Preserve the accepted diagram rigorously."
+  }
+]
